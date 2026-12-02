@@ -1,0 +1,39 @@
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# testes e ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
